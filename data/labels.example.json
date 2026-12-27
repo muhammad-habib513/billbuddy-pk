@@ -1,0 +1,21 @@
+{
+ "bill01.jpg": {
+  "company": "LESCO",
+  "reference_no": "01 12345 0000001X",
+  "billing_month": "NOV 2026",
+  "issue_date": "13 NOV 26",
+  "due_date": "23 NOV 26",
+  "units_consumed": "120",
+  "amount_within_due_date": "1500",
+  "amount_after_due_date": "1560"
+ },
+ "bill02.jpg": {
+  "company": "LESCO",
+  "reference_no": "01 12345 0000002Y",
+  "billing_month": "OCT 2026",
+  "issue_date": "13 OCT 26",
+  "due_date": "22 OCT 26",
+  "amount_within_due_date": "980",
+  "amount_after_due_date": "1020"
+ }
+}

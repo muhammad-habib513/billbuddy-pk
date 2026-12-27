@@ -1,0 +1,16 @@
+paddleocr>=2.7
+easyocr
+paddlepaddle>=2.6
+opencv-python-headless
+numpy
+pandas
+python-dateutil
+openai>=1.30
+streamlit
+pymupdf
+gradio
+pillow
+transformers
+accelerate
+torch
+rapidfuzz

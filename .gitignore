@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# PRIVATE DATA - bills contain names, addresses and reference numbers. Never commit these.
+data/images/
+data/labels.json
+data/*.pdf
+ocr_cache/
+ocr_cache.zip
+results/*.csv
+results.zip
+*.jpg
+*.jpeg
+*.png
+
+# secrets
+.env
+*.key
+kaggle.json

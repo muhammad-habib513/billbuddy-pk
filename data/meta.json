@@ -1,0 +1,118 @@
+{
+ "bill01.jpg": {
+  "split": "dev",
+  "group": "three_phase_MDI"
+ },
+ "bill02.jpg": {
+  "split": "test",
+  "group": "three_phase_MDI"
+ },
+ "bill03.jpg": {
+  "split": "test",
+  "group": "three_phase_MDI"
+ },
+ "bill04.jpg": {
+  "split": "test",
+  "group": "three_phase_MDI"
+ },
+ "bill05.jpg": {
+  "split": "dev",
+  "group": "single_phase_gen"
+ },
+ "bill06.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill07.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill08.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill09.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill10.jpg": {
+  "split": "dev",
+  "group": "single_phase_gen"
+ },
+ "bill11.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill12.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill13.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill14.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill15.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill16.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill17.jpg": {
+  "split": "dev",
+  "group": "single_phase_gen"
+ },
+ "bill18.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill19.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill20.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill21.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill22.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill23.jpg": {
+  "split": "dev",
+  "group": "single_phase_alt_layout"
+ },
+ "bill24.jpg": {
+  "split": "test",
+  "group": "single_phase_alt_layout"
+ },
+ "bill25.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill26.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill27.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill28.jpg": {
+  "split": "test",
+  "group": "single_phase_gen"
+ },
+ "bill29.jpg": {
+  "split": "dev",
+  "group": "single_phase_alt_layout"
+ }
+}
